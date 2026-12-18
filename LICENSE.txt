@@ -1,0 +1,74 @@
+ABI помощник торговца byDUSSHNILA
+Copyright (c) 2026 DUSSHNILA. Все права защищены. / All rights reserved.
+
+================================================================================
+РУССКИЙ
+================================================================================
+
+1. Разрешено
+   Бесплатно скачивать и использовать программу в личных некоммерческих целях,
+   а также делиться ссылкой на официальную страницу загрузки.
+
+2. Запрещено
+   а) изменять программу, декомпилировать, дизассемблировать или иным образом
+      восстанавливать её исходный код, кроме случаев, прямо разрешённых законом;
+   б) распространять изменённые копии программы, в том числе с изменёнными
+      ссылками, названием или авторством;
+   в) выкладывать программу (файл .exe или архив) где-либо, кроме официальной
+      страницы загрузки, без письменного разрешения автора;
+   г) продавать программу или использовать её в коммерческих целях.
+
+3. Без гарантий
+   Программа предоставляется «как есть», без каких-либо гарантий. Автор не
+   отвечает за любые последствия её использования, включая блокировку игрового
+   аккаунта, потерю данных или иной ущерб.
+
+4. Отношение к игре
+   Это неофициальный фанатский проект, не связанный с разработчиками и
+   издателями Arena Breakout: Infinite. Названия, изображения и звуки из игры
+   принадлежат их правообладателям и используются только для того, чтобы
+   программа могла распознавать предметы. Использование стороннего ПО может
+   нарушать правила игры — пользуйтесь на свой страх и риск.
+
+5. Сторонние компоненты
+   Программа содержит шрифт Montserrat (SIL Open Font License 1.1,
+   https://openfontlicense.org) и собрана с помощью Python и PyInstaller;
+   на эти компоненты распространяются их собственные лицензии.
+
+6. Используя программу, вы соглашаетесь с этими условиями.
+
+================================================================================
+ENGLISH
+================================================================================
+
+1. Permitted
+   You may download and use the program free of charge for personal,
+   non-commercial purposes, and share a link to the official download page.
+
+2. Prohibited
+   a) modifying, decompiling, disassembling or otherwise reconstructing the
+      program's source code, except where expressly permitted by law;
+   b) distributing modified copies of the program, including copies with
+      changed links, name or authorship;
+   c) uploading the program (the .exe file or an archive) anywhere other than
+      the official download page without the author's written permission;
+   d) selling the program or using it for commercial purposes.
+
+3. No warranty
+   The program is provided "as is", without warranty of any kind. The author
+   is not liable for any consequences of its use, including game account bans,
+   data loss or any other damage.
+
+4. Relation to the game
+   This is an unofficial fan project, not affiliated with the developers or
+   publishers of Arena Breakout: Infinite. Names, images and sounds from the
+   game belong to their respective owners and are used only so that the program
+   can recognise items. Using third-party software may violate the game's
+   rules — use it at your own risk.
+
+5. Third-party components
+   The program includes the Montserrat font (SIL Open Font License 1.1,
+   https://openfontlicense.org) and is built with Python and PyInstaller;
+   these components are covered by their own licenses.
+
+6. By using the program you agree to these terms.
