@@ -32,7 +32,7 @@
 - Узнаёт предметы и на фоне сирен, писка и музыки: долгие узкие тоны вырезаются из звука.
 - Каждый звук — отдельная карточка: сверху найденный звук (рамка цвета его редкости), ниже похожие и ближайший красный.
 - Компактный режим, прозрачность окна, 5 языков интерфейса (RU / EN / PT / JA / ZH).
-- Один exe-файл без установки. Нужна Windows 10 или 11 (64-бит). Текущая версия — **4.3**.
+- Один exe-файл без установки. Нужна Windows 10 или 11 (64-бит). Текущая версия — **4.4**.
 
 ## Как пользоваться
 
@@ -54,7 +54,7 @@
 > [!IMPORTANT]
 > **Перед запуском обязательно сверяйте SHA-256.** Если файл изменён хоть на один байт, отпечаток будет другим.
 
-**SHA-256 оригинала:** `6e4f16de7072ef4c79ea5b8d2e75fd276ad2791edc41d8271d15d08cd9a56cc8`
+**SHA-256 оригинала:** `5f3d55ec81ff5ebfcadefc05533dd5b0753e24378b36e71cdb5332c17d1ca988`
 
 **Как проверить, что файл оригинальный:**
 
@@ -99,7 +99,7 @@ The program listens to the game sound and compares the sound of the item you dra
 - Recognises items even over sirens, beeping and music: long narrow tones are cut out of the sound.
 - Each sound gets its own card: the matched sound on top (framed in its rarity colour), similar sounds and the nearest red one below.
 - Compact mode, window transparency, 5 interface languages (RU / EN / PT / JA / ZH). The program starts in Russian: click the rightmost button in the top-right corner (settings, to the right of «?») and choose **EN** in the «Язык» row.
-- A single exe, nothing to install. Requires Windows 10 or 11 (64-bit). Current version: **4.3**.
+- A single exe, nothing to install. Requires Windows 10 or 11 (64-bit). Current version: **4.4**.
 
 ## How to use
 
@@ -121,7 +121,7 @@ Download the program **only** from the [Releases](../../releases/latest) page.
 > [!IMPORTANT]
 > **Always verify the SHA-256 before running the file.** If the file is changed by even one byte, the fingerprint will be different.
 
-**SHA-256 of the original:** `6e4f16de7072ef4c79ea5b8d2e75fd276ad2791edc41d8271d15d08cd9a56cc8`
+**SHA-256 of the original:** `5f3d55ec81ff5ebfcadefc05533dd5b0753e24378b36e71cdb5332c17d1ca988`
 
 **How to check that the file is original:**
 
@@ -181,7 +181,7 @@ O programa ouve o som do jogo e compara o som do item que você arrasta no merca
 
 Baixe o programa **somente** na página [Releases](../../releases/latest).
 
-**SHA-256 do original:** `6e4f16de7072ef4c79ea5b8d2e75fd276ad2791edc41d8271d15d08cd9a56cc8`
+**SHA-256 do original:** `5f3d55ec81ff5ebfcadefc05533dd5b0753e24378b36e71cdb5332c17d1ca988`
 
 Para verificar: na pasta do programa, segure **Shift**, clique com o botão direito em um espaço vazio, escolha **«Abrir no Terminal»** (ou «Abrir janela do PowerShell aqui») e execute:
 
@@ -233,7 +233,7 @@ Gratuito para uso pessoal. É proibido modificar, distribuir cópias modificadas
 
 ダウンロードは必ず [Releases](../../releases/latest) ページから行ってください。
 
-**オリジナルの SHA-256：** `6e4f16de7072ef4c79ea5b8d2e75fd276ad2791edc41d8271d15d08cd9a56cc8`
+**オリジナルの SHA-256：** `5f3d55ec81ff5ebfcadefc05533dd5b0753e24378b36e71cdb5332c17d1ca988`
 
 確認方法：プログラムのフォルダーで **Shift** を押しながら空いている場所を右クリックし、**「ターミナルで開く」**（または「PowerShell ウィンドウをここで開く」）を選んで、次のコマンドを実行します。
 
@@ -285,7 +285,7 @@ Get-FileHash .\*.exe
 
 请**只**从 [Releases](../../releases/latest) 页面下载。
 
-**原版 SHA-256：** `6e4f16de7072ef4c79ea5b8d2e75fd276ad2791edc41d8271d15d08cd9a56cc8`
+**原版 SHA-256：** `5f3d55ec81ff5ebfcadefc05533dd5b0753e24378b36e71cdb5332c17d1ca988`
 
 校验方法：在程序所在文件夹中按住 **Shift**，右键单击空白处，选择 **「在终端中打开」**（或「在此处打开 PowerShell 窗口」），然后运行：
 
